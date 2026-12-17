@@ -1,0 +1,73 @@
+{
+ "portfolio": [],
+ "products": [
+  {
+   "title": "پکیج قالب محتوای اینستاگرام",
+   "title_en": "Instagram Content Template Kit",
+   "text": "مجموعه قالب‌های قابل ویرایش برای پست، استوری و کاور.",
+   "text_en": "Editable layouts for posts, stories and covers.",
+   "category": "social",
+   "image": ""
+  },
+  {
+   "title": "مجموعه کاور هایلایت",
+   "title_en": "Highlight Cover Collection",
+   "text": "آیکون‌ها و کاورهای هماهنگ برای دسته‌بندی حرفه‌ای صفحه.",
+   "text_en": "Coordinated icons and covers for a polished profile.",
+   "category": "social",
+   "image": ""
+  },
+  {
+   "title": "پکیج فایل‌های لایه‌باز فتوشاپ",
+   "title_en": "Photoshop Source File Bundle",
+   "text": "فایل‌های مرتب و قابل ویرایش برای استفاده در پروژه‌های طراحی.",
+   "text_en": "Organized editable files for design workflows.",
+   "category": "template",
+   "image": ""
+  },
+  {
+   "title": "پکیج موکاپ ارائه طرح",
+   "title_en": "Design Presentation Mockup Pack",
+   "text": "موکاپ‌های نمایشی برای ارائه منظم‌تر طرح‌ها و هویت بصری.",
+   "text_en": "Presentation mockups for showcasing designs and identities.",
+   "category": "mockup",
+   "image": ""
+  },
+  {
+   "title": "قالب‌های آماده اقلام چاپی",
+   "title_en": "Print Design Template Pack",
+   "text": "قالب‌های پایه برای طراحی سریع‌تر بروشور و اقلام تبلیغاتی.",
+   "text_en": "Starter layouts for faster brochure and print design.",
+   "category": "print",
+   "image": ""
+  },
+  {
+   "title": "پکیج کاور ریلز و استوری",
+   "title_en": "Reels & Story Cover Pack",
+   "text": "طرح‌های هماهنگ برای یکپارچگی بصری محتوای ویدیویی.",
+   "text_en": "Coordinated visuals for a consistent video content feed.",
+   "category": "social",
+   "image": ""
+  }
+ ],
+ "news": [
+  {
+   "title": "شروع فعالیت وب‌سایت فدائی سید",
+   "title_en": "Fadaie Seyed website launch",
+   "text": "از این پس می‌توانی خدمات، نمونه‌کارها، پکیج‌ها و محصولات دیجیتال را از طریق وب‌سایت بررسی کنی. برای ثبت سفارش از بخش ارتباط پیام بده.",
+   "text_en": "You can explore services, portfolio, packages and digital products on this website. Message me through the contact section to order."
+  },
+  {
+   "title": "تخمین اولیه هزینه خدمات",
+   "title_en": "Preliminary service estimates",
+   "text": "با استفاده از بخش تخمین قیمت می‌توانی خدمت، جزئیات و سطح موردنظر را انتخاب کنی و بازه تقریبی هزینه و زمان را ببینی. مبلغ نهایی پس از بررسی اعلام می‌شود.",
+   "text_en": "Use the price estimator to choose a service, details and tier, then view an indicative price and timeline. The final quote is confirmed after review."
+  },
+  {
+   "title": "به‌زودی؛ پکیج‌های فایل دیجیتال",
+   "title_en": "Coming soon: digital file packs",
+   "text": "فروشگاه برای جست‌وجو و معرفی پکیج‌های فایل آماده شده است. محصولات پس از آماده‌سازی فایل‌ها، تعیین مجوز استفاده و قیمت‌گذاری منتشر می‌شوند.",
+   "text_en": "The store is ready to list and search digital file packs. Products will be published after files, usage licenses and pricing are finalized."
+  }
+ ]
+}
