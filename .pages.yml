@@ -1,0 +1,41 @@
+media:
+  input: images
+  output: images
+content:
+  - name: site
+    label: "محتوای سایت"
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: portfolio
+        label: "نمونه‌کارها"
+        type: object
+        list: true
+        fields:
+          - {name: title, label: "عنوان", type: string}
+          - {name: title_en, label: "عنوان انگلیسی", type: string}
+          - {name: text, label: "توضیح", type: text}
+          - {name: text_en, label: "توضیح انگلیسی", type: text}
+          - {name: category, label: "دسته", type: select, options: {values: [branding, poster, print, digital]}}
+          - {name: image, label: "عکس", type: image}
+      - name: products
+        label: "محصولات"
+        type: object
+        list: true
+        fields:
+          - {name: title, label: "عنوان", type: string}
+          - {name: title_en, label: "عنوان انگلیسی", type: string}
+          - {name: text, label: "توضیح", type: text}
+          - {name: text_en, label: "توضیح انگلیسی", type: text}
+          - {name: category, label: "دسته", type: select, options: {values: [social, print, mockup, template]}}
+          - {name: image, label: "عکس", type: image}
+      - name: news
+        label: "اخبار"
+        type: object
+        list: true
+        fields:
+          - {name: title, label: "عنوان", type: string}
+          - {name: title_en, label: "عنوان انگلیسی", type: string}
+          - {name: text, label: "توضیح", type: text}
+          - {name: text_en, label: "توضیح انگلیسی", type: text}
