@@ -39,3 +39,107 @@ content:
           - {name: title_en, label: "عنوان انگلیسی", type: string}
           - {name: text, label: "توضیح", type: text}
           - {name: text_en, label: "توضیح انگلیسی", type: text}
+      - name: sec0
+        label: "منو"
+        type: object
+        list: true
+        fields:
+          - {name: key, label: "شناسه (تغییر نده)", type: string}
+          - {name: fa, label: "متن فارسی", type: text}
+          - {name: en, label: "متن انگلیسی", type: text}
+      - name: sec1
+        label: "بخش 1: استودیوی مستقل طراحی گرافیک"
+        type: object
+        list: true
+        fields:
+          - {name: key, label: "شناسه (تغییر نده)", type: string}
+          - {name: fa, label: "متن فارسی", type: text}
+          - {name: en, label: "متن انگلیسی", type: text}
+      - name: sec2
+        label: "بخش 2: خدمات طراحی با توجه به کاربرد "
+        type: object
+        list: true
+        fields:
+          - {name: key, label: "شناسه (تغییر نده)", type: string}
+          - {name: fa, label: "متن فارسی", type: text}
+          - {name: en, label: "متن انگلیسی", type: text}
+      - name: sec3
+        label: "بخش 3: قبل از سفارش، حدود هزینه را بد"
+        type: object
+        list: true
+        fields:
+          - {name: key, label: "شناسه (تغییر نده)", type: string}
+          - {name: fa, label: "متن فارسی", type: text}
+          - {name: en, label: "متن انگلیسی", type: text}
+      - name: sec4
+        label: "بخش 4: هر پروژه، یک روایت بصری."
+        type: object
+        list: true
+        fields:
+          - {name: key, label: "شناسه (تغییر نده)", type: string}
+          - {name: fa, label: "متن فارسی", type: text}
+          - {name: en, label: "متن انگلیسی", type: text}
+      - name: sec5
+        label: "بخش 5: سه سطح انتخاب، یک استاندارد کی"
+        type: object
+        list: true
+        fields:
+          - {name: key, label: "شناسه (تغییر نده)", type: string}
+          - {name: fa, label: "متن فارسی", type: text}
+          - {name: en, label: "متن انگلیسی", type: text}
+      - name: sec6
+        label: "بخش 6: محصولات و پکیج‌های آماده."
+        type: object
+        list: true
+        fields:
+          - {name: key, label: "شناسه (تغییر نده)", type: string}
+          - {name: fa, label: "متن فارسی", type: text}
+          - {name: en, label: "متن انگلیسی", type: text}
+      - name: sec7
+        label: "بخش 7: ابزارهایی برای اجرای دقیق‌تر."
+        type: object
+        list: true
+        fields:
+          - {name: key, label: "شناسه (تغییر نده)", type: string}
+          - {name: fa, label: "متن فارسی", type: text}
+          - {name: en, label: "متن انگلیسی", type: text}
+      - name: sec8
+        label: "بخش 8: طراحی با دقت، خلاقیت و توجه به"
+        type: object
+        list: true
+        fields:
+          - {name: key, label: "شناسه (تغییر نده)", type: string}
+          - {name: fa, label: "متن فارسی", type: text}
+          - {name: en, label: "متن انگلیسی", type: text}
+      - name: sec9
+        label: "بخش 9: پیش از شروع، این‌ها را بدان."
+        type: object
+        list: true
+        fields:
+          - {name: key, label: "شناسه (تغییر نده)", type: string}
+          - {name: fa, label: "متن فارسی", type: text}
+          - {name: en, label: "متن انگلیسی", type: text}
+      - name: sec10
+        label: "بخش 10: تازه‌ترین خبرها و اطلاعیه‌ها."
+        type: object
+        list: true
+        fields:
+          - {name: key, label: "شناسه (تغییر نده)", type: string}
+          - {name: fa, label: "متن فارسی", type: text}
+          - {name: en, label: "متن انگلیسی", type: text}
+      - name: sec11
+        label: "بخش 11: ایده بعدی‌ات را شروع کنیم؟"
+        type: object
+        list: true
+        fields:
+          - {name: key, label: "شناسه (تغییر نده)", type: string}
+          - {name: fa, label: "متن فارسی", type: text}
+          - {name: en, label: "متن انگلیسی", type: text}
+      - name: sec12
+        label: "پایین صفحه"
+        type: object
+        list: true
+        fields:
+          - {name: key, label: "شناسه (تغییر نده)", type: string}
+          - {name: fa, label: "متن فارسی", type: text}
+          - {name: en, label: "متن انگلیسی", type: text}
