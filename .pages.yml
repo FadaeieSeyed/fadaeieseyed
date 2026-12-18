@@ -8,6 +8,43 @@ content:
     path: content.json
     format: json
     fields:
+      - name: sections
+        label: "بخش‌های جدید (بالای ارتباط)"
+        type: object
+        list: true
+        fields:
+          - {name: kicker, label: "عنوان کوچک", type: string}
+          - {name: title, label: "عنوان", type: string}
+          - {name: title_en, label: "عنوان انگلیسی", type: string}
+          - {name: text, label: "متن", type: text}
+          - {name: text_en, label: "متن انگلیسی", type: text}
+          - {name: image, label: "عکس", type: image}
+          - {name: button_text, label: "متن دکمه", type: string}
+          - {name: button_text_en, label: "متن دکمه انگلیسی", type: string}
+          - {name: button_link, label: "لینک دکمه (مثلا #pages)", type: string}
+          - {name: show_in_menu, label: "نمایش در منو", type: boolean}
+      - name: services
+        label: "خدمات"
+        type: object
+        list: true
+        fields:
+          - {name: no, label: "شماره/برچسب (مثلا 08 / WEB)", type: string}
+          - {name: title, label: "عنوان", type: string}
+          - {name: title_en, label: "عنوان انگلیسی", type: string}
+          - {name: text, label: "توضیح", type: text}
+          - {name: text_en, label: "توضیح انگلیسی", type: text}
+          - {name: link_text, label: "متن لینک", type: string}
+          - {name: link_text_en, label: "متن لینک انگلیسی", type: string}
+          - {name: link, label: "مقصد لینک (مثلا #packages)", type: string}
+      - name: faq
+        label: "سوالات متداول"
+        type: object
+        list: true
+        fields:
+          - {name: q, label: "سوال", type: string}
+          - {name: q_en, label: "سوال انگلیسی", type: string}
+          - {name: a, label: "پاسخ", type: text}
+          - {name: a_en, label: "پاسخ انگلیسی", type: text}
       - name: portfolio
         label: "نمونه‌کارها"
         type: object
