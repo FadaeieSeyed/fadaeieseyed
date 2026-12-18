@@ -155,6 +155,13 @@ const pic=x=>x.image?`style="background:url('${encodeURI(x.image)}') center/cove
 function fill(sel,list,fn){if(list&&list.length)$(sel).innerHTML=list.map(fn).join('')}
 fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
 if(d.texts)Object.values(d.texts).flat().forEach(t=>{const e=document.querySelector('[data-key="'+t.key+'"]');if(e){e.dataset.fa=t.fa;e.dataset.en=t.en}});
+
+fill('.service-grid',d.services,x=>`<article class="service reveal visible"><span class="service-no">${esc(x.no)}</span>${tx('h3',x,'title')}${tx('p',x,'text')}<a class="service-link" href="${esc(x.link||'#pages')}" data-fa="${esc(x.link_text)}" data-en="${esc(x.link_text_en||x.link_text)}">${esc(x.link_text)}</a></article>`);
+fill('.faq-list',d.faq,x=>`<div class="faq-item reveal visible"><button class="faq-q"><span data-fa="${esc(x.q)}" data-en="${esc(x.q_en||x.q)}">${esc(x.q)}</span><span>＋</span></button><div class="faq-a" data-fa="${esc(x.a)}" data-en="${esc(x.a_en||x.a)}">${esc(x.a)}</div></div>`);
+$$('.faq-q').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('open'));
+(d.sections||[]).forEach((x,i)=>{const id='custom-'+(i+1);const sec=document.createElement('section');sec.id=id;
+sec.innerHTML=`<div class="wrap"><div class="section-top reveal visible"><div>${x.kicker?`<div class="kicker">${esc(x.kicker)}</div>`:''}${tx('h2',x,'title')}</div>${tx('p',x,'text')}</div>${x.image?`<img src="${encodeURI(x.image)}" alt="" style="max-width:100%;border-radius:18px;margin-top:22px">`:''}${x.button_text?`<p style="margin-top:22px"><a class="btn" href="${esc(x.button_link||'#pages')}" data-fa="${esc(x.button_text)}" data-en="${esc(x.button_text_en||x.button_text)}">${esc(x.button_text)}</a></p>`:''}</div>`;
+$('#contact').before(sec);if(x.show_in_menu){const a=document.createElement('a');a.href='#'+id;a.dataset.fa=x.title;a.dataset.en=x.title_en||x.title;a.textContent=x.title;$('#navlinks').append(a)}});
 fill('.project-grid',d.portfolio,x=>`<article class="project reveal visible" data-cat="${esc(x.category)}"><div class="project-art" ${pic(x)}></div><div class="project-info">${tx('h3',x,'title')}${tx('p',x,'text')}</div></article>`);
 fill('#productGrid',d.products,x=>`<article class="product-card reveal visible" data-category="${esc(x.category)}" data-search="${esc(x.title+' '+x.title_en)}"><div class="product-art art-${x.category==='template'?'psd':esc(x.category)}" ${pic(x)}></div><div class="product-info">${tx('h3',x,'title')}${tx('p',x,'text')}<div class="product-bottom"><a class="btn small secondary" href="#pages" data-fa="سفارش" data-en="Order">سفارش</a></div></div></article>`);
 fill('.news-grid',d.news,x=>`<article class="news-card reveal visible">${tx('h3',x,'title')}${tx('p',x,'text')}</article>`);
