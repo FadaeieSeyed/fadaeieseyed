@@ -1,737 +1,176 @@
 {
- "portfolio": [],
- "products": [
-  {
-   "title": "پکیج قالب محتوای اینستاگرام",
-   "title_en": "Instagram Content Template Kit",
-   "text": "مجموعه قالب‌های قابل ویرایش برای پست، استوری و کاور.",
-   "text_en": "Editable layouts for posts, stories and covers.",
-   "category": "social",
-   "image": ""
-  },
-  {
-   "title": "مجموعه کاور هایلایت",
-   "title_en": "Highlight Cover Collection",
-   "text": "آیکون‌ها و کاورهای هماهنگ برای دسته‌بندی حرفه‌ای صفحه.",
-   "text_en": "Coordinated icons and covers for a polished profile.",
-   "category": "social",
-   "image": ""
-  },
-  {
-   "title": "پکیج فایل‌های لایه‌باز فتوشاپ",
-   "title_en": "Photoshop Source File Bundle",
-   "text": "فایل‌های مرتب و قابل ویرایش برای استفاده در پروژه‌های طراحی.",
-   "text_en": "Organized editable files for design workflows.",
-   "category": "template",
-   "image": ""
-  },
-  {
-   "title": "پکیج موکاپ ارائه طرح",
-   "title_en": "Design Presentation Mockup Pack",
-   "text": "موکاپ‌های نمایشی برای ارائه منظم‌تر طرح‌ها و هویت بصری.",
-   "text_en": "Presentation mockups for showcasing designs and identities.",
-   "category": "mockup",
-   "image": ""
-  },
-  {
-   "title": "قالب‌های آماده اقلام چاپی",
-   "title_en": "Print Design Template Pack",
-   "text": "قالب‌های پایه برای طراحی سریع‌تر بروشور و اقلام تبلیغاتی.",
-   "text_en": "Starter layouts for faster brochure and print design.",
-   "category": "print",
-   "image": ""
-  },
-  {
-   "title": "پکیج کاور ریلز و استوری",
-   "title_en": "Reels & Story Cover Pack",
-   "text": "طرح‌های هماهنگ برای یکپارچگی بصری محتوای ویدیویی.",
-   "text_en": "Coordinated visuals for a consistent video content feed.",
-   "category": "social",
-   "image": ""
-  }
- ],
- "news": [
-  {
-   "title": "شروع فعالیت وب‌سایت فدائی سید",
-   "title_en": "Fadaie Seyed website launch",
-   "text": "از این پس می‌توانی خدمات، نمونه‌کارها، پکیج‌ها و محصولات دیجیتال را از طریق وب‌سایت بررسی کنی. برای ثبت سفارش از بخش ارتباط پیام بده.",
-   "text_en": "You can explore services, portfolio, packages and digital products on this website. Message me through the contact section to order."
-  },
-  {
-   "title": "تخمین اولیه هزینه خدمات",
-   "title_en": "Preliminary service estimates",
-   "text": "با استفاده از بخش تخمین قیمت می‌توانی خدمت، جزئیات و سطح موردنظر را انتخاب کنی و بازه تقریبی هزینه و زمان را ببینی. مبلغ نهایی پس از بررسی اعلام می‌شود.",
-   "text_en": "Use the price estimator to choose a service, details and tier, then view an indicative price and timeline. The final quote is confirmed after review."
-  },
-  {
-   "title": "به‌زودی؛ پکیج‌های فایل دیجیتال",
-   "title_en": "Coming soon: digital file packs",
-   "text": "فروشگاه برای جست‌وجو و معرفی پکیج‌های فایل آماده شده است. محصولات پس از آماده‌سازی فایل‌ها، تعیین مجوز استفاده و قیمت‌گذاری منتشر می‌شوند.",
-   "text_en": "The store is ready to list and search digital file packs. Products will be published after files, usage licenses and pricing are finalized."
-  }
- ],
- "texts": {
-  "sec0": [
-   {
-    "key": "k1",
-    "fa": "خدمات",
-    "en": "Services"
-   },
-   {
-    "key": "k2",
-    "fa": "نمونه‌کارها",
-    "en": "Portfolio"
-   },
-   {
-    "key": "k3",
-    "fa": "تخمین قیمت",
-    "en": "Price estimate"
-   },
-   {
-    "key": "k4",
-    "fa": "پلن‌های خدمات",
-    "en": "Service plans"
-   },
-   {
-    "key": "k5",
-    "fa": "محصولات",
-    "en": "Products"
-   },
-   {
-    "key": "k6",
-    "fa": "درباره من",
-    "en": "About"
-   },
-   {
-    "key": "k7",
-    "fa": "اخبار و اطلاعیه‌ها",
-    "en": "News & notices"
-   },
-   {
-    "key": "k8",
-    "fa": "سؤالات",
-    "en": "FAQ"
-   },
-   {
-    "key": "k9",
-    "fa": "ارتباط",
-    "en": "Contact"
-   }
+  "services": [
+    {
+      "no": "01 / BRAND",
+      "title": "طراحی لوگو و هویت بصری",
+      "title_en": "Logo & Visual Identity",
+      "text": "خلق نشانه و زبان بصری منسجم برای معرفی متمایز برندها و کسب‌وکارها.",
+      "text_en": "Distinctive marks and coherent visual systems for brands and businesses.",
+      "link_text": "مشاهده پکیج‌ها ←",
+      "link_text_en": "View packages →",
+      "link": "#packages"
+    },
+    {
+      "no": "02 / POSTER",
+      "title": "پوستر مذهبی و تبلیغاتی",
+      "title_en": "Religious & Advertising Posters",
+      "text": "طراحی پوسترهای مناسبتی، فرهنگی و تبلیغاتی با ترکیب‌بندی هدفمند.",
+      "text_en": "Purposeful poster design for campaigns, cultural events and occasions.",
+      "link_text": "مشاهده پکیج‌ها ←",
+      "link_text_en": "View packages →",
+      "link": "#packages"
+    },
+    {
+      "no": "03 / SOCIAL",
+      "title": "طراحی محتوای شبکه‌های اجتماعی",
+      "title_en": "Social Media Design",
+      "text": "پست، استوری، کاور ریلز، کاور هایلایت، قالب اختصاصی و پکیج‌های محتوایی اینستاگرام.",
+      "text_en": "Posts, stories, Reels covers, highlight covers, custom templates and Instagram content packages.",
+      "link_text": "تخمین هزینه ←",
+      "link_text_en": "Estimate price →",
+      "link": "#estimate"
+    },
+    {
+      "no": "04 / PRINT",
+      "title": "بروشور و اقلام چاپی",
+      "title_en": "Brochures & Print Design",
+      "text": "طراحی و صفحه‌آرایی اقلام چاپی متناسب با محتوا، ساختار و مخاطب.",
+      "text_en": "Print-ready layouts designed around content, structure and audience.",
+      "link_text": "مشاهده پکیج‌ها ←",
+      "link_text_en": "View packages →",
+      "link": "#packages"
+    },
+    {
+      "no": "05 / LABEL",
+      "title": "لیبل و بسته‌بندی",
+      "title_en": "Labels & Packaging",
+      "text": "طراحی گرافیکی لیبل و اجزای بصری متناسب با محصول و هویت برند.",
+      "text_en": "Product labels and packaging visuals aligned with brand identity.",
+      "link_text": "مشاهده پکیج‌ها ←",
+      "link_text_en": "View packages →",
+      "link": "#packages"
+    },
+    {
+      "no": "06 / DIGITAL",
+      "title": "بنر و محتوای دیجیتال",
+      "title_en": "Web Banners & Digital Content",
+      "text": "طراحی بنر وب‌سایت و محتوای بصری برای فضاها و اندازه‌های مختلف.",
+      "text_en": "Website banners and digital assets for different placements and formats.",
+      "link_text": "مشاهده پکیج‌ها ←",
+      "link_text_en": "View packages →",
+      "link": "#packages"
+    },
+    {
+      "no": "07 / WEB + PHOTO",
+      "title": "طراحی سایت و فوتومونتاژ تبلیغاتی",
+      "title_en": "Web Design & Advertising Photomontage",
+      "text": "از طراحی صفحات وب و بنرهای دیجیتال تا فوتومونتاژهای تبلیغاتی.",
+      "text_en": "From website pages and digital banners to advertising photomontage.",
+      "link_text": "سفارش ←",
+      "link_text_en": "Order →",
+      "link": "#pages"
+    }
   ],
-  "sec1": [
-   {
-    "key": "k10",
-    "fa": "استودیوی مستقل طراحی گرافیک",
-    "en": "Independent Graphic Design Studio"
-   },
-   {
-    "key": "k11",
-    "fa": "از طراحی لوگو و هویت بصری تا پوستر، بروشور، لیبل و راهکارهای تبلیغاتی؛ هر اثر با توجه به هدف، مخاطب و هویت سفارش شکل می‌گیرد.",
-    "en": "From logos and visual identities to posters, brochures, labels and advertising visuals — every design is shaped around its purpose, audience and brand character."
-   },
-   {
-    "key": "k12",
-    "fa": "مشاهده نمونه‌کارها ↙",
-    "en": "Explore portfolio ↙"
-   },
-   {
-    "key": "k13",
-    "fa": "شروع یک پروژه",
-    "en": "Start a project"
-   },
-   {
-    "key": "k14",
-    "fa": "طراحی دقیق · ارتباط شفاف · خروجی متناسب با نیاز پروژه",
-    "en": "Thoughtful design · Clear communication · Purposeful results"
-   },
-   {
-    "key": "k15",
-    "fa": "✳ طراحی با جزئیات",
-    "en": "✳ Detail-driven design"
-   },
-   {
-    "key": "k16",
-    "fa": "هویت بصری · گرافیک",
-    "en": "Visual identity · Graphic"
-   }
+  "faq": [
+    {
+      "q": "چطور پروژه اختصاصی ثبت کنم؟",
+      "q_en": "How do I request a custom project?",
+      "a": "روی دکمه «سفارش» بزن و از راه‌های ارتباطی به من پیام بده.",
+      "a_en": "Tap Order and message me through any contact channel."
+    },
+    {
+      "q": "آیا نمونه‌کارها قابل خرید هستند؟",
+      "q_en": "Can I buy portfolio projects?",
+      "a": "خیر؛ نمونه‌کارها فقط برای مشاهده هستند. برای سفارش کار مشابه پیام بدهید.",
+      "a_en": "No. Portfolio items are for viewing; message me to order similar work."
+    },
+    {
+      "q": "فایل لایه‌باز چگونه تحویل می‌شود؟",
+      "q_en": "How are editable source files delivered?",
+      "a": "در پکیج پرمیوم فایل لایه‌باز مرتب‌شده در محدوده مجوز عناصر استفاده‌شده ارائه می‌شود. در سایر پکیج‌ها تحویل آن هزینه جداگانه دارد.",
+      "a_en": "The Premium tier includes an organized editable source file, subject to third-party asset licenses. In other tiers, source files are an additional service."
+    },
+    {
+      "q": "زمان تحویل چطور محاسبه می‌شود؟",
+      "q_en": "How is delivery time calculated?",
+      "a": "زمان بر اساس روزهای کاری و توافق هر خدمت محاسبه می‌شود. اگر اطلاعات یا تأیید لازم دیر برسد، زمان‌بندی با ثبت دلیل و اطلاع‌رسانی اصلاح خواهد شد.",
+      "a_en": "Timelines are based on working days and the agreed service scope. Delays in required information or approvals are documented and communicated before adjusting the schedule."
+    },
+    {
+      "q": "برای لغو سفارش چه کار کنم؟",
+      "q_en": "How can I cancel an order?",
+      "a": "برای بررسی شرایط لغو پیام بدهید؛ شرایط مالی بر اساس پیشرفت کار بررسی می‌شود.",
+      "a_en": "Message me to review a cancellation; settlement depends on progress."
+    },
+    {
+      "q": "آیا پرداخت پروژه اختصاصی داخل سایت است؟",
+      "q_en": "Can I pay for custom projects on the website?",
+      "a": "خیر. در سایت پرداختی صورت نمیگیرد و شرایط مالی در گفت‌وگو هماهنگ می‌شود.",
+      "a_en": "No. There is no payment on the site; fees are agreed directly."
+    }
   ],
-  "sec2": [
-   {
-    "key": "k17",
-    "fa": "خدمات طراحی با توجه به کاربرد نهایی، سطح جزئیات و نیاز واقعی هر سفارش ارائه می‌شوند.",
-    "en": "Design services tailored to the intended use, required detail and real needs of each project."
-   }
+  "products": [
+    {
+      "title": "پکیج قالب محتوای اینستاگرام",
+      "title_en": "Instagram Content Template Kit",
+      "text": "مجموعه قالب‌های قابل ویرایش برای پست، استوری و کاور.",
+      "text_en": "Editable layouts for posts, stories and covers.",
+      "category": "social"
+    },
+    {
+      "title": "مجموعه کاور هایلایت",
+      "title_en": "Highlight Cover Collection",
+      "text": "آیکون‌ها و کاورهای هماهنگ برای دسته‌بندی حرفه‌ای صفحه.",
+      "text_en": "Coordinated icons and covers for a polished profile.",
+      "category": "social"
+    },
+    {
+      "title": "پکیج فایل‌های لایه‌باز فتوشاپ",
+      "title_en": "Photoshop Source File Bundle",
+      "text": "فایل‌های مرتب و قابل ویرایش برای استفاده در پروژه‌های طراحی.",
+      "text_en": "Organized editable files for design workflows.",
+      "category": "template"
+    },
+    {
+      "title": "پکیج موکاپ ارائه طرح",
+      "title_en": "Design Presentation Mockup Pack",
+      "text": "موکاپ‌های نمایشی برای ارائه منظم‌تر طرح‌ها و هویت بصری.",
+      "text_en": "Presentation mockups for showcasing designs and identities.",
+      "category": "mockup"
+    },
+    {
+      "title": "قالب‌های آماده اقلام چاپی",
+      "title_en": "Print Design Template Pack",
+      "text": "قالب‌های پایه برای طراحی سریع‌تر بروشور و اقلام تبلیغاتی.",
+      "text_en": "Starter layouts for faster brochure and print design.",
+      "category": "print"
+    },
+    {
+      "title": "پکیج کاور ریلز و استوری",
+      "title_en": "Reels & Story Cover Pack",
+      "text": "طرح‌های هماهنگ برای یکپارچگی بصری محتوای ویدیویی.",
+      "text_en": "Coordinated visuals for a consistent video content feed.",
+      "category": "social"
+    }
   ],
-  "sec3": [
-   {
-    "key": "k39",
-    "fa": "قبل از سفارش، حدود هزینه را بدان.",
-    "en": "Know the estimated cost before you order."
-   },
-   {
-    "key": "k40",
-    "fa": "نوع خدمت و جزئیات اصلی را انتخاب کن؛ یک بازه قیمت و زمان تقریبی بر اساس اطلاعات واردشده محاسبه می‌شود. برآورد نهایی پس از بررسی مدیریت اعلام خواهد شد.",
-    "en": "Choose a service and its key requirements to receive an estimated price range and timeline. The final quote is confirmed after management review."
-   },
-   {
-    "key": "k41",
-    "fa": "دسته اصلی خدمت",
-    "en": "Main service category"
-   },
-   {
-    "key": "k42",
-    "fa": "هویت بصری و لوگو",
-    "en": "Branding & logo"
-   },
-   {
-    "key": "k43",
-    "fa": "پوستر و تبلیغات",
-    "en": "Posters & advertising"
-   },
-   {
-    "key": "k44",
-    "fa": "شبکه‌های اجتماعی و اینستاگرام",
-    "en": "Social media & Instagram"
-   },
-   {
-    "key": "k45",
-    "fa": "بروشور، کاتالوگ و اقلام چاپی",
-    "en": "Brochures, catalogues & print"
-   },
-   {
-    "key": "k46",
-    "fa": "بسته‌بندی و لیبل",
-    "en": "Packaging & labels"
-   },
-   {
-    "key": "k47",
-    "fa": "وب‌سایت و گرافیک دیجیتال",
-    "en": "Websites & digital graphics"
-   },
-   {
-    "key": "k48",
-    "fa": "فوتومونتاژ و تصاویر تبلیغاتی",
-    "en": "Photomontage & advertising visuals"
-   },
-   {
-    "key": "k49",
-    "fa": "جزئیات خدمت",
-    "en": "Service details"
-   },
-   {
-    "key": "k50",
-    "fa": "سطح پیچیدگی",
-    "en": "Design complexity"
-   },
-   {
-    "key": "k51",
-    "fa": "تعداد خروجی / صفحات",
-    "en": "Number of deliverables / pages"
-   },
-   {
-    "key": "k52",
-    "fa": "سطح پکیج",
-    "en": "Package tier"
-   },
-   {
-    "key": "k53",
-    "fa": "وضعیت محتوای اولیه",
-    "en": "Initial content readiness"
-   },
-   {
-    "key": "k54",
-    "fa": "زمان‌بندی",
-    "en": "Schedule"
-   },
-   {
-    "key": "k55",
-    "fa": "به‌روزرسانی برآورد",
-    "en": "Update estimate"
-   },
-   {
-    "key": "k56",
-    "fa": "بازه برآورد اولیه",
-    "en": "Preliminary estimated range"
-   },
-   {
-    "key": "k57",
-    "fa": "زمان تقریبی (روز کاری)",
-    "en": "Estimated timeline (working days)"
-   },
-   {
-    "key": "k58",
-    "fa": "سطح انتخاب‌شده",
-    "en": "Selected level"
-   },
-   {
-    "key": "k59",
-    "fa": "این عدد یک برآورد آزمایشی بر اساس تعرفه‌های پایه پیشنهادی است، نه قیمت قطعی. مبلغ نهایی با بررسی بریف، ابعاد، پیچیدگی، حقوق استفاده و ظرفیت زمانی تأیید می‌شود.",
-    "en": "This is an indicative estimate based on draft base rates, not a final quote or payment invoice. The final amount depends on the brief, dimensions, complexity, usage rights and schedule."
-   },
-   {
-    "key": "k60",
-    "fa": "سفارش",
-    "en": "Order"
-   }
-  ],
-  "sec4": [
-   {
-    "key": "k61",
-    "fa": "هر پروژه، یک روایت بصری.",
-    "en": "Every project tells a visual story."
-   },
-   {
-    "key": "k62",
-    "fa": "نمونه‌های واقعی پس از انتخاب و تأیید انتشار در این بخش قرار می‌گیرند. کاتالوگ و فوتومونتاژ در گالری عمومی نمایش داده نمی‌شوند.",
-    "en": "Approved public projects will appear here. Catalogues and advertising photomontages are excluded from the public gallery."
-   },
-   {
-    "key": "k63",
-    "fa": "همه",
-    "en": "All"
-   },
-   {
-    "key": "k64",
-    "fa": "هویت بصری",
-    "en": "Branding"
-   },
-   {
-    "key": "k65",
-    "fa": "پوستر",
-    "en": "Posters"
-   },
-   {
-    "key": "k66",
-    "fa": "چاپی",
-    "en": "Print"
-   },
-   {
-    "key": "k67",
-    "fa": "دیجیتال",
-    "en": "Digital"
-   },
-   {
-    "key": "k68",
-    "fa": "این کارت‌ها نمونه چیدمان هستند، نه نمونه‌کار واقعی یا ادعای انجام پروژه؛ آثار تأییدشده جایگزین خواهند شد.",
-    "en": "These are layout placeholders, not actual portfolio claims. Approved real work will replace them."
-   }
-  ],
-  "sec5": [
-   {
-    "key": "k69",
-    "fa": "سه سطح انتخاب، یک استاندارد کیفیت.",
-    "en": "Three ways to work. One quality standard."
-   },
-   {
-    "key": "k70",
-    "fa": "هر خدمت سه پکیج مستقل دارد. جزئیات نهایی، تعداد خروجی، ابعاد، اصلاحات و قیمت بر اساس نوع خدمت در صفحه اختصاصی همان پکیج مشخص می‌شود.",
-    "en": "Each service has three dedicated tiers. Exact deliverables, dimensions, revisions and pricing are defined on each service-specific package page."
-   },
-   {
-    "key": "k71",
-    "fa": "شروع هوشمندانه",
-    "en": "A smart start"
-   },
-   {
-    "key": "k72",
-    "fa": "اقتصادی",
-    "en": "Essential"
-   },
-   {
-    "key": "k73",
-    "fa": "برای نیازهای مشخص و بودجه کنترل‌شده؛ با حفظ کیفیت پایه.",
-    "en": "For clear needs and controlled budgets, without compromising the essentials."
-   },
-   {
-    "key": "k74",
-    "fa": "طراحی اختصاصی متناسب با بریف",
-    "en": "Custom design based on your brief"
-   },
-   {
-    "key": "k75",
-    "fa": "خروجی نهایی مناسب استفاده",
-    "en": "Final files ready for use"
-   },
-   {
-    "key": "k76",
-    "fa": "یک مرحله اصلاح جزئی",
-    "en": "One round of minor revisions"
-   },
-   {
-    "key": "k77",
-    "fa": "تحویل طبق زمان‌بندی توافق‌شده",
-    "en": "Delivery on the agreed schedule"
-   },
-   {
-    "key": "k78",
-    "fa": "سفارش",
-    "en": "Order"
-   },
-   {
-    "key": "k79",
-    "fa": "پیشنهاد محبوب",
-    "en": "Most balanced"
-   },
-   {
-    "key": "k80",
-    "fa": "حرفه‌ای",
-    "en": "Professional"
-   },
-   {
-    "key": "k81",
-    "fa": "تعادل مناسب میان امکانات، جزئیات و ارزش نهایی.",
-    "en": "A stronger balance of features, refinement and value."
-   },
-   {
-    "key": "k82",
-    "fa": "تمام امکانات پکیج اقتصادی",
-    "en": "Everything in Essential"
-   },
-   {
-    "key": "k83",
-    "fa": "جزئیات و پرداخت بصری بیشتر",
-    "en": "More visual refinement and detail"
-   },
-   {
-    "key": "k84",
-    "fa": "دو مرحله اصلاح",
-    "en": "Two revision rounds"
-   },
-   {
-    "key": "k85",
-    "fa": "خروجی‌های تکمیلی متناسب با خدمت",
-    "en": "Additional deliverables by service"
-   },
-   {
-    "key": "k86",
-    "fa": "سفارش",
-    "en": "Order"
-   },
-   {
-    "key": "k87",
-    "fa": "بالاترین سطح تحویل",
-    "en": "Premium delivery"
-   },
-   {
-    "key": "k88",
-    "fa": "پرمیوم",
-    "en": "Premium"
-   },
-   {
-    "key": "k89",
-    "fa": "برای سفارش‌هایی که ارائه کامل‌تر و فایل قابل ویرایش اهمیت دارد.",
-    "en": "For projects that need a fuller handoff and editable source files."
-   },
-   {
-    "key": "k90",
-    "fa": "تمام امکانات پکیج حرفه‌ای",
-    "en": "Everything in Professional"
-   },
-   {
-    "key": "k91",
-    "fa": "فایل لایه‌باز رایگان و مرتب",
-    "en": "Organized editable source file included"
-   },
-   {
-    "key": "k92",
-    "fa": "موکاپ و ارائه حرفه‌ای",
-    "en": "Mockup and polished presentation"
-   },
-   {
-    "key": "k93",
-    "fa": "اولویت بررسی و هماهنگی تحویل",
-    "en": "Priority review and delivery coordination"
-   },
-   {
-    "key": "k94",
-    "fa": "سفارش",
-    "en": "Order"
-   },
-   {
-    "key": "k95",
-    "fa": "قیمت ثابت و جزئیات هر پکیج پس از انتخاب نوع خدمت نمایش داده می‌شود؛ قیمت‌ها به تومان خواهند بود. برای سفارش پیام بده.",
-    "en": "Exact service-specific prices will be shown after selecting a service. Prices are in toman. Message me to order."
-   }
-  ],
-  "sec6": [
-   {
-    "key": "k96",
-    "fa": "محصولات و پکیج‌های آماده.",
-    "en": "Ready-to-use digital products."
-   },
-   {
-    "key": "k97",
-    "fa": "پکیج‌های فایل دیجیتال، قالب‌ها و منابع طراحی در این بخش قرار می‌گیرند. برای پیدا کردن محصول، عنوان یا نوع فایل را جست‌وجو کن.",
-    "en": "Digital file bundles, templates and design resources will live here. Search by product name or file type."
-   },
-   {
-    "key": "k98",
-    "fa": "همه دسته‌ها",
-    "en": "All categories"
-   },
-   {
-    "key": "k99",
-    "fa": "شبکه‌های اجتماعی",
-    "en": "Social media"
-   },
-   {
-    "key": "k100",
-    "fa": "چاپ و تبلیغات",
-    "en": "Print & advertising"
-   },
-   {
-    "key": "k101",
-    "fa": "موکاپ و ارائه",
-    "en": "Mockups & presentation"
-   },
-   {
-    "key": "k102",
-    "fa": "قالب و فایل لایه‌باز",
-    "en": "Templates & source files"
-   },
-   {
-    "key": "k103",
-    "fa": "محصولی با این مشخصات پیدا نشد؛ عبارت دیگری را جست‌وجو کن.",
-    "en": "No products match your search. Try another term."
-   },
-   {
-    "key": "k104",
-    "fa": "برای اطلاع از قیمت و سفارش هر محصول پیام بده.",
-    "en": "Message me for prices and orders."
-   }
-  ],
-  "sec7": [
-   {
-    "key": "k105",
-    "fa": "ابزارهایی برای اجرای دقیق‌تر.",
-    "en": "Tools for thoughtful execution."
-   },
-   {
-    "key": "k106",
-    "fa": "ترکیبی از ابزارهای طراحی حرفه‌ای و فناوری‌های هوش مصنوعی در مسیر ایده‌پردازی و اجرا.",
-    "en": "A mix of professional design software and AI tools for ideation and production."
-   }
-  ],
-  "sec8": [
-   {
-    "key": "k107",
-    "fa": "طراحی با دقت، خلاقیت و توجه به جزئیات.",
-    "en": "Design shaped by precision, creativity and detail."
-   },
-   {
-    "key": "k108",
-    "fa": "من امیرمحمد آیتی هستم و با نام «فدائی سید» در زمینه طراحی فعالیت می‌کنم. تمرکز من بر خلق آثار گرافیکی هدفمند، اجرای دقیق و ارائه خروجی متناسب با نیاز هر پروژه است. هدفم این است که هر سفارش، نتیجه‌ای قابل دفاع و ارزشمند برای صاحب آن باشد.",
-    "en": "I'm Amir Mohammad Ayati, working under the name Fadaie Seyed. My focus is on purposeful visual design, precise execution and deliverables tailored to each project's needs. Every commission should become a considered and valuable result for its owner."
-   },
-   {
-    "key": "k109",
-    "fa": "ارتباط مستقیم",
-    "en": "Direct communication"
-   },
-   {
-    "key": "k110",
-    "fa": "تمرکز بر جزئیات",
-    "en": "Detail focused"
-   },
-   {
-    "key": "k111",
-    "fa": "هویت مستقل",
-    "en": "Independent identity"
-   }
-  ],
-  "sec9": [
-   {
-    "key": "k112",
-    "fa": "پیش از شروع، این‌ها را بدان.",
-    "en": "A few things to know before we start."
-   },
-   {
-    "key": "k113",
-    "fa": "شفافیت در روند سفارش، تحویل و پشتیبانی بخشی از تجربه همکاری است.",
-    "en": "Clarity around ordering, delivery and support is part of the experience."
-   }
-  ],
-  "sec10": [
-   {
-    "key": "k126",
-    "fa": "تازه‌ترین خبرها و اطلاعیه‌ها.",
-    "en": "News, updates & announcements."
-   },
-   {
-    "key": "k127",
-    "fa": "اطلاعیه‌های مربوط به خدمات، انتشار محصولات جدید، تغییرات و خبرهای استودیو را از این بخش دنبال کن.",
-    "en": "Follow studio updates, service notices, new product releases and important announcements here."
-   },
-   {
-    "key": "k128",
-    "fa": "برای سفارش و پیگیری از بخش ارتباط پیام بده.",
-    "en": "Use the contact section to order or follow up."
-   }
-  ],
-  "sec11": [
-   {
-    "key": "k129",
-    "fa": "ایده بعدی‌ات را شروع کنیم؟",
-    "en": "Shall we bring your next idea to life?"
-   },
-   {
-    "key": "k130",
-    "fa": "جزئیات پروژه‌ات را مطرح کن تا مسیر مناسب طراحی را بررسی کنیم.",
-    "en": "Tell me about your project and let's find the right design direction."
-   }
-  ],
-  "sec12": [
-   {
-    "key": "k131",
-    "fa": "برای همکاری، سفارش یا پیگیری از راه‌های ارتباطی زیر استفاده کن.",
-    "en": "For commissions, orders or support, reach me through these channels."
-   },
-   {
-    "key": "k132",
-    "fa": "پیج‌های من",
-    "en": "My pages"
-   },
-   {
-    "key": "k133",
-    "fa": "خدمات",
-    "en": "Services"
-   },
-   {
-    "key": "k134",
-    "fa": "تخمین قیمت",
-    "en": "Price estimate"
-   },
-   {
-    "key": "k135",
-    "fa": "پلن‌ها",
-    "en": "Plans"
-   },
-   {
-    "key": "k136",
-    "fa": "محصولات",
-    "en": "Products"
-   },
-   {
-    "key": "k137",
-    "fa": "قوانین و سؤالات",
-    "en": "FAQ & Terms"
-   },
-   {
-    "key": "k138",
-    "fa": "تمام حقوق محفوظ است. © فدائی سید",
-    "en": "All rights reserved. © Fadaie Seyed"
-   }
+  "news": [
+    {
+      "title": "شروع فعالیت وب‌سایت فدائی سید",
+      "title_en": "Fadaie Seyed website launch",
+      "text": "از این پس می‌توانی خدمات، نمونه‌کارها، پکیج‌ها و محصولات دیجیتال را از طریق وب‌سایت بررسی کنی. برای ثبت سفارش از بخش ارتباط پیام بده.",
+      "text_en": "You can explore services, portfolio, packages and digital products on this website. Message me through the contact section to order."
+    },
+    {
+      "title": "تخمین اولیه هزینه خدمات",
+      "title_en": "Preliminary service estimates",
+      "text": "با استفاده از بخش تخمین قیمت می‌توانی خدمت، جزئیات و سطح موردنظر را انتخاب کنی و بازه تقریبی هزینه و زمان را ببینی. مبلغ نهایی پس از بررسی اعلام می‌شود.",
+      "text_en": "Use the price estimator to choose a service, details and tier, then view an indicative price and timeline. The final quote is confirmed after review."
+    },
+    {
+      "title": "به‌زودی؛ پکیج‌های فایل دیجیتال",
+      "title_en": "Coming soon: digital file packs",
+      "text": "فروشگاه برای جست‌وجو و معرفی پکیج‌های فایل آماده شده است. محصولات پس از آماده‌سازی فایل‌ها، تعیین مجوز استفاده و قیمت‌گذاری منتشر می‌شوند.",
+      "text_en": "The store is ready to list and search digital file packs. Products will be published after files, usage licenses and pricing are finalized."
+    }
   ]
- },
- "services": [
-  {
-   "no": "01 / BRAND",
-   "title": "طراحی لوگو و هویت بصری",
-   "title_en": "Logo & Visual Identity",
-   "text": "خلق نشانه و زبان بصری منسجم برای معرفی متمایز برندها و کسب‌وکارها.",
-   "text_en": "Distinctive marks and coherent visual systems for brands and businesses.",
-   "link_text": "مشاهده پکیج‌ها ←",
-   "link_text_en": "View packages →",
-   "link": "#packages"
-  },
-  {
-   "no": "02 / POSTER",
-   "title": "پوستر مذهبی و تبلیغاتی",
-   "title_en": "Religious & Advertising Posters",
-   "text": "طراحی پوسترهای مناسبتی، فرهنگی و تبلیغاتی با ترکیب‌بندی هدفمند.",
-   "text_en": "Purposeful poster design for campaigns, cultural events and occasions.",
-   "link_text": "مشاهده پکیج‌ها ←",
-   "link_text_en": "View packages →",
-   "link": "#packages"
-  },
-  {
-   "no": "03 / SOCIAL",
-   "title": "طراحی محتوای شبکه‌های اجتماعی",
-   "title_en": "Social Media Design",
-   "text": "پست، استوری، کاور ریلز، کاور هایلایت، قالب اختصاصی و پکیج‌های محتوایی اینستاگرام.",
-   "text_en": "Posts, stories, Reels covers, highlight covers, custom templates and Instagram content packages.",
-   "link_text": "تخمین هزینه ←",
-   "link_text_en": "Estimate price →",
-   "link": "#estimate"
-  },
-  {
-   "no": "04 / PRINT",
-   "title": "بروشور و اقلام چاپی",
-   "title_en": "Brochures & Print Design",
-   "text": "طراحی و صفحه‌آرایی اقلام چاپی متناسب با محتوا، ساختار و مخاطب.",
-   "text_en": "Print-ready layouts designed around content, structure and audience.",
-   "link_text": "مشاهده پکیج‌ها ←",
-   "link_text_en": "View packages →",
-   "link": "#packages"
-  },
-  {
-   "no": "05 / LABEL",
-   "title": "لیبل و بسته‌بندی",
-   "title_en": "Labels & Packaging",
-   "text": "طراحی گرافیکی لیبل و اجزای بصری متناسب با محصول و هویت برند.",
-   "text_en": "Product labels and packaging visuals aligned with brand identity.",
-   "link_text": "مشاهده پکیج‌ها ←",
-   "link_text_en": "View packages →",
-   "link": "#packages"
-  },
-  {
-   "no": "06 / DIGITAL",
-   "title": "بنر و محتوای دیجیتال",
-   "title_en": "Web Banners & Digital Content",
-   "text": "طراحی بنر وب‌سایت و محتوای بصری برای فضاها و اندازه‌های مختلف.",
-   "text_en": "Website banners and digital assets for different placements and formats.",
-   "link_text": "مشاهده پکیج‌ها ←",
-   "link_text_en": "View packages →",
-   "link": "#packages"
-  },
-  {
-   "no": "07 / WEB + PHOTO",
-   "title": "طراحی سایت و فوتومونتاژ تبلیغاتی",
-   "title_en": "Web Design & Advertising Photomontage",
-   "text": "از طراحی صفحات وب و بنرهای دیجیتال تا فوتومونتاژهای تبلیغاتی.",
-   "text_en": "From website pages and digital banners to advertising photomontage.",
-   "link_text": "سفارش ←",
-   "link_text_en": "Order →",
-   "link": "#pages"
-  }
- ],
- "faq": [
-  {
-   "q": "چطور پروژه اختصاصی ثبت کنم؟",
-   "q_en": "How do I request a custom project?",
-   "a": "روی دکمه «سفارش» بزن و از راه‌های ارتباطی به من پیام بده.",
-   "a_en": "Tap Order and message me through any contact channel."
-  },
-  {
-   "q": "آیا نمونه‌کارها قابل خرید هستند؟",
-   "q_en": "Can I buy portfolio projects?",
-   "a": "خیر؛ نمونه‌کارها فقط برای مشاهده هستند. برای سفارش کار مشابه پیام بده.",
-   "a_en": "No. Portfolio items are for viewing; message me to order similar work."
-  },
-  {
-   "q": "فایل لایه‌باز چگونه تحویل می‌شود؟",
-   "q_en": "How are editable source files delivered?",
-   "a": "در پکیج پرمیوم فایل لایه‌باز مرتب‌شده در محدوده مجوز عناصر استفاده‌شده ارائه می‌شود. در سایر پکیج‌ها تحویل آن هزینه جداگانه دارد.",
-   "a_en": "The Premium tier includes an organized editable source file, subject to third-party asset licenses. In other tiers, source files are an additional service."
-  },
-  {
-   "q": "زمان تحویل چطور محاسبه می‌شود؟",
-   "q_en": "How is delivery time calculated?",
-   "a": "زمان بر اساس روزهای کاری و توافق هر خدمت محاسبه می‌شود. اگر اطلاعات یا تأیید لازم دیر برسد، زمان‌بندی با ثبت دلیل و اطلاع‌رسانی اصلاح خواهد شد.",
-   "a_en": "Timelines are based on working days and the agreed service scope. Delays in required information or approvals are documented and communicated before adjusting the schedule."
-  },
-  {
-   "q": "برای لغو سفارش چه کار کنم؟",
-   "q_en": "How can I cancel an order?",
-   "a": "برای بررسی شرایط لغو پیام بده؛ شرایط مالی بر اساس پیشرفت کار بررسی می‌شود.",
-   "a_en": "Message me to review a cancellation; settlement depends on progress."
-  },
-  {
-   "q": "آیا پرداخت پروژه اختصاصی داخل سایت است؟",
-   "q_en": "Can I pay for custom projects on the website?",
-   "a": "خیر. در سایت پرداختی انجام نمی‌شود و شرایط مالی در گفت‌وگو هماهنگ می‌شود.",
-   "a_en": "No. There is no payment on the site; fees are agreed directly."
-  }
- ],
- "sections": []
 }
